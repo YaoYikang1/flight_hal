@@ -1,0 +1,12 @@
+flight_hal\port.o: Mid\portable\port.c
+flight_hal\port.o: ./Mid/include/FreeRTOS.h
+flight_hal\port.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+flight_hal\port.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+flight_hal\port.o: ./Mid/FreeRTOSConfig.h
+flight_hal\port.o: ./Mid/include/projdefs.h
+flight_hal\port.o: ./Mid/include/portable.h
+flight_hal\port.o: ./Mid/include/deprecated_definitions.h
+flight_hal\port.o: ./Mid/portable/portmacro.h
+flight_hal\port.o: ./Mid/include/mpu_wrappers.h
+flight_hal\port.o: ./Mid/include/task.h
+flight_hal\port.o: ./Mid/include/list.h

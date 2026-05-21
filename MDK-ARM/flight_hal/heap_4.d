@@ -1,0 +1,14 @@
+flight_hal\heap_4.o: Mid\portable\heap_4.c
+flight_hal\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+flight_hal\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+flight_hal\heap_4.o: ./Mid/include/FreeRTOS.h
+flight_hal\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+flight_hal\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+flight_hal\heap_4.o: ./Mid/FreeRTOSConfig.h
+flight_hal\heap_4.o: ./Mid/include/projdefs.h
+flight_hal\heap_4.o: ./Mid/include/portable.h
+flight_hal\heap_4.o: ./Mid/include/deprecated_definitions.h
+flight_hal\heap_4.o: ./Mid/portable/portmacro.h
+flight_hal\heap_4.o: ./Mid/include/mpu_wrappers.h
+flight_hal\heap_4.o: ./Mid/include/task.h
+flight_hal\heap_4.o: ./Mid/include/list.h
